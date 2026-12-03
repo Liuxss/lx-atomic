@@ -19,11 +19,14 @@ public class ModCreativeTabs {
                     .icon(() -> new ItemStack(ModItems.URANIUM_INGOT.get()))
                     .displayItems(((params, output) -> {
                         List.of(
+                                ModItems.ORE_CRUSHER.get(),
+                                ModItems.URANINITE_ORE.get(),
+                                ModItems.URANINITE.get(),
                                 ModItems.URANIUM_INGOT.get(),
                                 ModItems.URANIUM_SALT.get(),
-                                ModItems.URANIUM_NUGGET.get()
+                                ModItems.URANIUM_NUGGET.get(),
+                                ModItems.YELLOWCAKE.get()
                         ).forEach(output::accept);
-                    }))
-                    .build()
+                    })).build()
     );
 }

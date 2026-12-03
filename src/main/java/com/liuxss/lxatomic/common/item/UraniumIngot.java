@@ -1,11 +1,15 @@
 package com.liuxss.lxatomic.common.item;
 
-import com.liuxss.lxatomic.common.utility.Radiation;
-import net.minecraft.world.entity.Entity; // <--- DEBE SER ESTE
+import com.liuxss.lxatomic.common.effect.RadiationMobEffect;
+import com.liuxss.lxatomic.common.registry.ModEffects;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.Level;
+import org.jspecify.annotations.Nullable;
 
 public class UraniumIngot extends Item {
     public UraniumIngot(Properties properties) {
@@ -15,10 +19,14 @@ public class UraniumIngot extends Item {
     }
 
     @Override
-    public void inventoryTick(ItemStack stack, Level level, Entity entity, int slotId, boolean isSelected) {
-        // Primero verificamos si es una entidad viva para llamar a nuestra utilidad
+    public void inventoryTick(ItemStack stack, ServerLevel level, Entity entity, @Nullable EquipmentSlot slot) {
         if (entity instanceof LivingEntity livingEntity) {
-            Radiation.applyRadiation(livingEntity, level, 1);
+            MobEffectInstance current = livingEntity.getEffect(ModEffects.RADIATION);
+            if (current == null || current.getDuration() <= 40) {
+                livingEntity.addEffect(new MobEffectInstance(
+                        ModEffects.RADIATION, 200, 1, false, true
+                ));
+            }
         }
     }
 }
