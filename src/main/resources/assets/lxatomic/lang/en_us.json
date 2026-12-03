@@ -1,8 +1,10 @@
 {
   "itemGroup.lxatomic_tab": "LX's Atomic",
+  "itemGroup.lxatomic_flasks_tab": "LX's Atomic Flasks",
 
   "effect.lxatomic.radiation": "Radiation",
 
+  "block.lxatomic.deepslate_uraninite_ore": "Deepslate Uraninite Ore",
   "block.lxatomic.uraninite_ore": "Uraninite Ore",
   "block.lxatomic.ore_crusher": "Ore Crusher",
 
@@ -10,5 +12,10 @@
   "item.lxatomic.uranium_salt": "Uranium Salt",
   "item.lxatomic.uranium_nugget": "Uranium Nugget",
   "item.lxatomic.uraninite": "Uraninite",
-  "item.lxatomic.yellowcake": "Yellowcake"
+  "item.lxatomic.yellowcake": "Yellowcake",
+
+  "item.lxatomic.beaker": "Beaker",
+  "item.lxatomic.erlenmeyer_flask": "Erlenmeyer Flask",
+  "item.lxatomic.glass_funnel": "Glass Funnel",
+  "item.lxatomic.round_bottom_flask": "Round Bottom Flask"
 }

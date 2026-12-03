@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "lxatomic:uraninite_ore"
+    "lxatomic:deepslate_uraninite_ore",
+    "lxatomic:uraninite_ore",
+    "lxatomic:ore_crusher"
   ]
 }
