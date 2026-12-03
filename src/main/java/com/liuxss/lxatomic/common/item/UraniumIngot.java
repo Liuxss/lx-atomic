@@ -1,6 +1,5 @@
 package com.liuxss.lxatomic.common.item;
 
-import com.liuxss.lxatomic.common.effect.RadiationMobEffect;
 import com.liuxss.lxatomic.common.registry.ModEffects;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.effect.MobEffectInstance;
