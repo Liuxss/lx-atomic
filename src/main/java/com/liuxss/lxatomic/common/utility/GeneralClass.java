@@ -8,7 +8,6 @@ import net.minecraft.world.level.Level;
 
 public class GeneralClass {
     public static void spawnParticles(Level level, BlockPos pos, int color) {
-        double d0 = (double)0.5625F;
         RandomSource randomsource = level.random;
         for(Direction direction : Direction.values()) {
             BlockPos blockpos = pos.relative(direction);
