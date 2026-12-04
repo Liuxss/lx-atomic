@@ -8,7 +8,6 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-
 public class OreCrusher extends Block {
     private static final VoxelShape SHAPE = Shapes.or(
             Block.box(0.0D, 0.0D, 0.0D, 16.0D, 14.0D, 16.0D),
@@ -18,7 +17,6 @@ public class OreCrusher extends Block {
     public OreCrusher (Properties properties) {
         super(properties);
     }
-
 
     @Override
     protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
